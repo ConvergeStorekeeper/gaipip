@@ -1,0 +1,13 @@
+include plugin.json gemini-extension.json AGENTS.md CLAUDE.md GEMINI.md
+include assets/catalog.sqlite examples/final-report.md
+recursive-include architecture *.md
+recursive-include knowledge *.md
+recursive-include examples *.json *.jsonl *.html *.sarif *.py *.txt
+recursive-include skills *
+recursive-include agents *.md
+recursive-include rules *.md
+recursive-include .claude/agents *.md
+recursive-include .codex/agents *.toml
+recursive-include .cursor/rules *.mdc
+recursive-include .claude-plugin *.json
+recursive-include .cursor-plugin *.json

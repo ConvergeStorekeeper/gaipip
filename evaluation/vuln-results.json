@@ -1,0 +1,173 @@
+{
+  "schema": "open-security-agent/vuln-benchmark@1",
+  "route_audit": {
+    "tp": 4,
+    "fp": 0,
+    "tn": 4,
+    "fn": 0,
+    "precision_pct": 100.0,
+    "recall_pct": 100.0,
+    "cases": [
+      {
+        "id": "fastapi-missing-put-guard",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "fastapi-router-level-guard-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "express-neighbour-delete-gap",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "express-public-auth-routes-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "nextjs-app-router-sibling-gap",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "nextjs-app-router-guarded-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "nextjs-project-guard-helper-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "nextjs-open-route-beside-project-guards",
+        "expected": true,
+        "predicted": true
+      }
+    ]
+  },
+  "taint_slice": {
+    "tp": 8,
+    "fp": 0,
+    "tn": 8,
+    "fn": 0,
+    "precision_pct": 100.0,
+    "recall_pct": 100.0,
+    "cases": [
+      {
+        "id": "python-interprocedural-sqli",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "python-parameterized-sql-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "python-sqlalchemy-core-bound-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "python-name-collision-ambiguous-receiver-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "python-nosql-where-injection",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "python-mcp-tool-cmdi",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "python-typed-int-route-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "js-cross-file-sqli",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "js-nosql-where-and-vm-sandbox",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "js-parameterized-query-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "js-regexp-exec-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "js-child-process-alias-cmdi",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "js-sql-builder-bound-where-clean",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "js-sql-builder-interpolated-where",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "js-mongoose-raw-request-filter",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "python-str-find-clean",
+        "expected": false,
+        "predicted": false
+      }
+    ]
+  },
+  "authz_replay": {
+    "tp": 2,
+    "fp": 0,
+    "tn": 2,
+    "fn": 0,
+    "precision_pct": 100.0,
+    "recall_pct": 100.0,
+    "cases": [
+      {
+        "id": "admin-export-broken-auth",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "invoice-bola",
+        "expected": true,
+        "predicted": true
+      },
+      {
+        "id": "order-enforced",
+        "expected": false,
+        "predicted": false
+      },
+      {
+        "id": "spa-fallback-clean",
+        "expected": false,
+        "predicted": false
+      }
+    ]
+  }
+}

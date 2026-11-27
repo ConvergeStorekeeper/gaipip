@@ -1,0 +1,19 @@
+{
+  "name": "open-security-agent",
+  "displayName": "Open Security Agent",
+  "version": "0.19.0",
+  "description": "Review security changes with your coding agent. Compare local assessments, check the evidence behind fixes and track unresolved risks through deployment.",
+  "author": {
+    "name": "Bernardo Araújo Iannini",
+    "url": "https://github.com/iannini25"
+  },
+  "homepage": "https://opensec.bernardoiannini.com/",
+  "repository": "https://github.com/iannini25/open-security-agent",
+  "logo": "assets/mascots/red.jpg",
+  "suggestedPrompts": [
+    "Run Phase 0 security discovery on this repo, map trust boundaries and STRIDE threats, and prioritize the highest-risk controls.",
+    "Use Open Security Agent Red Team to audit authentication, authorization, and business logic invariants across this project.",
+    "Take these scanner exports (nuclei/ffuf/SARIF), build the surface ledger, and verify every candidate with an independent oracle before reporting.",
+    "Have Security Review challenge the top findings, let Yellow Team design boundary-level controls, and have Security Builder implement fixes with regression tests."
+  ]
+}

@@ -1,0 +1,35 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Open Security Agent
+
+> Review security changes with your coding agent. Compare local assessments, check the evidence behind fixes and track unresolved risks through deployment.
+
+- Author: [Bernardo Iannini](https://www.bernardoiannini.com/), Full Stack Developer & AI Designer
+- Source code: https://github.com/iannini25/open-security-agent (Apache 2.0)
+- Package: https://pypi.org/project/open-security-agent/
+- Portfolio page: https://www.bernardoiannini.com/projetos/open-security-agent.html
+
+## What it does
+
+- Read the design and identify the control owner. Use the local assessment to prepare an approval plan. Keep original evidence and a separate assessment for the revised build.
+- The findings report lists candidates. The fixes report compares revisions. Keep regression results, reviewer decisions and accepted risks distinct. Reports are available in English and Portuguese as offline HTML and PDF.
+- Use the project catalog for guidance on application security, infrastructure, cryptography, post-quantum migration, supply chains, agent permissions and recovery. Project-specific evidence determines the review outcome.
+- Client adapters cover Claude Code, Codex, Antigravity, Gemini CLI, Cursor, Windsurf, GitHub Copilot, OpenCode and DeepSeek. Check the client guide for the supported layout and host requirements.
+
+## Production use
+
+- [Release checklist](https://github.com/iannini25/open-security-agent/blob/main/docs/production-review.md)
+- [Production reviews and public case studies](https://github.com/iannini25/open-security-agent/blob/main/docs/case-studies/README.md)
+- [Benchmark methods and limitations](https://github.com/iannini25/open-security-agent/blob/main/docs/validation.md)
+
+## Examples
+
+- [Findings report: OWASP Juice Shop](https://opensec.bernardoiannini.com/reports/juice-shop-findings.html)
+- [Fixes report: dvpwa](https://opensec.bernardoiannini.com/reports/dvpwa-fixes.html)
+
+## Docs
+
+- [README](https://github.com/iannini25/open-security-agent#readme)
+- [Reports guide](https://github.com/iannini25/open-security-agent/blob/main/docs/reports.md)
+- [Static access-control and taint benchmark](https://github.com/iannini25/open-security-agent/blob/main/docs/case-studies/static-access-control-and-taint.md)
+- [Post-quantum migration note](https://github.com/iannini25/open-security-agent/blob/main/knowledge/cryptography/post-quantum-migration.md)
+- [Security review, December 2026](https://github.com/iannini25/open-security-agent/blob/main/docs/security-review-2026-12.md)

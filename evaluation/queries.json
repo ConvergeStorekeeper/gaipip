@@ -1,0 +1,414 @@
+[
+  [
+    "TNS listener",
+    "networking-oracle-listener"
+  ],
+  [
+    "OIDC",
+    "apis-oauth-oidc"
+  ],
+  [
+    "cache HTTP",
+    "web-http-cache"
+  ],
+  [
+    "Kubernetes RBAC",
+    "containers-network-rbac"
+  ],
+  [
+    "nonce AEAD",
+    "cryptography-aead-kdf"
+  ],
+  [
+    "evidence custody",
+    "forensics-chain-of-custody"
+  ],
+  [
+    "SBOM provenance",
+    "supply-chain-provenance-sbom"
+  ],
+  [
+    "AD CS",
+    "identity-adcs-federation"
+  ],
+  [
+    "approval payroll",
+    "architecture-assurance"
+  ],
+  [
+    "policy adapters",
+    "architecture-policy-adapters"
+  ],
+  [
+    "DNSSEC",
+    "networking-dns-segmentation"
+  ],
+  [
+    "sigma rule quality",
+    "detection-sigma-quality"
+  ],
+  [
+    "astral dessert",
+    null
+  ],
+  [
+    "qzvxlmnop",
+    null
+  ],
+  [
+    "saturnian patisserie",
+    null
+  ],
+  [
+    "SQL injection",
+    "web-sql-injection"
+  ],
+  [
+    "XSS",
+    "web-xss"
+  ],
+  [
+    "SSRF",
+    "web-ssrf"
+  ],
+  [
+    "prompt injection",
+    "ai-prompt-injection"
+  ],
+  [
+    "path traversal",
+    "web-path-traversal-file-upload"
+  ],
+  [
+    "command injection",
+    "web-command-code-injection"
+  ],
+  [
+    "prototype pollution",
+    "web-deserialization-prototype-pollution"
+  ],
+  [
+    "SSTI",
+    "web-ssti-expression-injection"
+  ],
+  [
+    "XXE",
+    "web-xxe-unsafe-parsers"
+  ],
+  [
+    "GraphQL WebSocket",
+    "apis-graphql-grpc-websockets"
+  ],
+  [
+    "mass assignment",
+    "apis-mass-assignment-data-exposure"
+  ],
+  [
+    "TOCTOU race conditions",
+    "apis-business-logic-race-conditions"
+  ],
+  [
+    "row level security",
+    "data-database-rls-least-privilege"
+  ],
+  [
+    "STRIDE threat modeling",
+    "research-threat-modeling-architecture-review"
+  ],
+  [
+    "excessive agency LLM",
+    "ai-llm-output-agency-consumption"
+  ],
+  [
+    "retrieval authorization citation integrity",
+    "ai-retrieval-authority"
+  ],
+  [
+    "deployment parity effective policy",
+    "research-environment-parity"
+  ],
+  [
+    "data export backup authorization",
+    "data-export-lifecycle"
+  ],
+  [
+    "false positive rebuttal",
+    "research-false-positive-rebuttal"
+  ],
+  [
+    "advisory freshness",
+    "supply-chain-advisory-freshness"
+  ],
+  [
+    "agent pre execution authorization",
+    "ai-pre-execution-trust"
+  ],
+  [
+    "Wazuh Suricata SOC telemetry",
+    "detection-soc-telemetry-evidence"
+  ],
+  [
+    "Sigma logsource backend validation",
+    "detection-sigma-logsource-validation"
+  ],
+  [
+    "OWASP WSTG control coverage",
+    "web-wstg-control-evidence"
+  ],
+  [
+    "effective identity privileges endpoint",
+    "identity-effective-privilege-evidence"
+  ],
+  [
+    "post-quantum ML-KEM",
+    "cryptography-post-quantum-migration"
+  ],
+  [
+    "harvest now decrypt later",
+    "cryptography-post-quantum-migration"
+  ],
+  [
+    "CBOM",
+    "cryptography-crypto-agility-inventory"
+  ],
+  [
+    "Argon2id",
+    "cryptography-algorithm-selection-password-hashing"
+  ],
+  [
+    "tool poisoning",
+    "ai-mcp-tool-poisoning-server-trust"
+  ],
+  [
+    "memory poisoning",
+    "ai-agent-memory-poisoning-exfiltration"
+  ],
+  [
+    "trusted publishing",
+    "supply-chain-release-integrity-dependency-cooldowns"
+  ],
+  [
+    "request smuggling",
+    "web-request-smuggling"
+  ],
+  [
+    "TLS certificate lifecycle",
+    "cryptography-tls-configuration-certificate-lifecycle"
+  ],
+  [
+    "KMS envelope encryption",
+    "cryptography-key-management-kms-hsm"
+  ],
+  [
+    "secrets management",
+    "data-secrets-management"
+  ],
+  [
+    "passkeys WebAuthn",
+    "identity-passkeys-webauthn-sessions"
+  ],
+  [
+    "PassRole privilege escalation",
+    "cloud-iam-privilege-escalation-paths"
+  ],
+  [
+    "container escape",
+    "containers-container-escape-runtime-hardening"
+  ],
+  [
+    "model supply chain",
+    "ai-model-supply-chain"
+  ],
+  [
+    "ransomware backups",
+    "detection-ransomware-resilience-incident-response"
+  ],
+  [
+    "LGPD",
+    "governance-privacy-lgpd-gdpr"
+  ],
+  [
+    "timing side channel",
+    "foundations-side-channels"
+  ],
+  [
+    "Kerberoasting",
+    "offensive-active-directory-attack-paths"
+  ],
+  [
+    "seccomp",
+    "systems-linux-confinement"
+  ],
+  [
+    "CVSS EPSS",
+    "governance-cve-prioritization"
+  ],
+  [
+    "ASLR",
+    "binaries-binary-mitigations"
+  ],
+  [
+    "WebRTC TURN DTLS",
+    "networking-webrtc-media-signaling"
+  ],
+  [
+    "Purdue model",
+    "iot-ot-industrial-architecture"
+  ],
+  [
+    "secure boot firmware",
+    "iot-ot-wireless-firmware"
+  ],
+  [
+    "malware sandbox",
+    "malware-sandbox-evidence"
+  ],
+  [
+    "Android exported components",
+    "mobile-android"
+  ],
+  [
+    "iOS keychain",
+    "mobile-ios"
+  ],
+  [
+    "rules of engagement",
+    "offensive-engagement-authorization-scope"
+  ],
+  [
+    "D3FEND",
+    "purple-control-countermeasures"
+  ],
+  [
+    "chain of custody",
+    "forensics-chain-of-custody"
+  ],
+  [
+    "speculative execution",
+    "foundations-hardware"
+  ],
+  [
+    "idempotency key",
+    "foundations-concurrency"
+  ],
+  [
+    "SeImpersonatePrivilege",
+    "systems-windows-token"
+  ],
+  [
+    "WebRTC",
+    "networking-webrtc-media-signaling"
+  ],
+  [
+    "penetration test authorization and scope",
+    "offensive-engagement-authorization-scope"
+  ],
+  [
+    "attack surface mapping and reconnaissance",
+    "offensive-reconnaissance-attack-surface"
+  ],
+  [
+    "service enumeration and vulnerability validation",
+    "offensive-active-enumeration-service-discovery"
+  ],
+  [
+    "web application testing methodology WSTG",
+    "offensive-web-application-assessment"
+  ],
+  [
+    "password spraying and credential stuffing",
+    "offensive-credential-access-password-attacks"
+  ],
+  [
+    "privilege escalation SUID sudo token",
+    "offensive-privilege-escalation"
+  ],
+  [
+    "lateral movement pass the hash segmentation",
+    "offensive-lateral-movement-pivoting"
+  ],
+  [
+    "Active Directory privilege graph effective rights",
+    "identity-ad-privilege-graph"
+  ],
+  [
+    "DCSync delegation certificate services",
+    "offensive-active-directory-attack-paths"
+  ],
+  [
+    "cloud role escalation metadata service",
+    "offensive-cloud-identity-escalation"
+  ],
+  [
+    "penetration test report severity retest",
+    "offensive-reporting-severity-retest"
+  ],
+  [
+    "autonomous pentest agent architecture",
+    "offensive-autonomous-pentest-agent-architecture"
+  ],
+  [
+    "purple team telemetry contract",
+    "purple-roe-metrics"
+  ],
+  [
+    "KyberSlash LMS stateful signing",
+    "cryptography-pqc-side-channels-implementation"
+  ],
+  [
+    "JOSE COSE composite PKI ML-DSA",
+    "cryptography-pqc-tokens-jose-cose-pki"
+  ],
+  [
+    "hypothesis task trees disproof gates",
+    "offensive-white-box-reachability-hypothesis-trees"
+  ],
+  [
+    "pre-install auditing SKILL.md MCP plugins",
+    "ai-skill-and-plugin-supply-chain-auditing"
+  ],
+  [
+    "OCSF alert fusion hash-chained containment",
+    "detection-agentic-soc-alert-fusion-and-auto-defense"
+  ],
+  [
+    "spec-first Red-Green-Refactor state graphs ratchets",
+    "foundations-agentic-engineering-tdd-and-graphs"
+  ],
+  [
+    "route table authorization gap neighbour",
+    "offensive-access-control-route-auditing"
+  ],
+  [
+    "source to sink taint slicing",
+    "offensive-source-to-sink-taint-slicing"
+  ],
+  [
+    "HTTP header injection CRLF response splitting",
+    "web-header-injection-crlf"
+  ],
+  [
+    "CSV formula injection spreadsheet export",
+    "web-csv-formula-injection"
+  ],
+  [
+    "HTTP parameter pollution duplicate parameters",
+    "web-http-parameter-pollution"
+  ],
+  [
+    "regular expression denial of service ReDoS",
+    "apis-regex-denial-of-service"
+  ],
+  [
+    "SAML single sign-on assertion signature",
+    "identity-saml-sso-assertions"
+  ],
+  [
+    "using reference corpora checklist review",
+    "offensive-reference-corpora"
+  ],
+  [
+    "agent harness hooks permissions MCP servers",
+    "ai-agent-harness-configuration"
+  ]
+]

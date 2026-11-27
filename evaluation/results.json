@@ -1,0 +1,522 @@
+{
+  "profile": "warm FTS only, one process, top 3, 20 repetitions",
+  "python": "3.13.15",
+  "sqlite": "3.50.4",
+  "index_bytes": 1417216,
+  "queries_timed": 2060,
+  "positive": 100,
+  "top1": 100,
+  "top3": 100,
+  "negative": 3,
+  "empty_as_expected": 3,
+  "median_ms": 0.149,
+  "p95_ms": 0.245,
+  "results": {
+    "TNS listener": [
+      "networking-oracle-listener"
+    ],
+    "OIDC": [
+      "apis-oauth-oidc",
+      "identity-saml-sso-assertions",
+      "architecture-adaptive-assessment-workflow"
+    ],
+    "cache HTTP": [
+      "web-http-cache",
+      "web-header-injection-crlf",
+      "foundations-side-channels"
+    ],
+    "Kubernetes RBAC": [
+      "containers-network-rbac",
+      "containers-oci-k8s",
+      "offensive-active-enumeration-service-discovery"
+    ],
+    "nonce AEAD": [
+      "cryptography-aead-kdf",
+      "cryptography-crypto-state"
+    ],
+    "evidence custody": [
+      "forensics-chain-of-custody"
+    ],
+    "SBOM provenance": [
+      "supply-chain-provenance-sbom",
+      "supply-chain-advisory-freshness",
+      "architecture-adaptive-assessment-workflow"
+    ],
+    "AD CS": [
+      "identity-adcs-federation",
+      "offensive-active-directory-attack-paths"
+    ],
+    "approval payroll": [
+      "architecture-assurance"
+    ],
+    "policy adapters": [
+      "architecture-policy-adapters",
+      "architecture-decision-template"
+    ],
+    "DNSSEC": [
+      "networking-dns-segmentation"
+    ],
+    "sigma rule quality": [
+      "detection-sigma-quality"
+    ],
+    "astral dessert": [],
+    "qzvxlmnop": [],
+    "saturnian patisserie": [],
+    "SQL injection": [
+      "web-sql-injection",
+      "web-nosql-ldap-orm-injection",
+      "offensive-source-to-sink-taint-slicing"
+    ],
+    "XSS": [
+      "web-xss",
+      "architecture-adaptive-assessment-workflow"
+    ],
+    "SSRF": [
+      "web-ssrf",
+      "offensive-cloud-identity-escalation",
+      "apis-webhooks-async-messaging"
+    ],
+    "prompt injection": [
+      "ai-prompt-injection",
+      "offensive-autonomous-pentest-agent-architecture",
+      "ai-llm-output-agency-consumption"
+    ],
+    "path traversal": [
+      "web-path-traversal-file-upload",
+      "offensive-web-application-assessment",
+      "offensive-active-directory-attack-paths"
+    ],
+    "command injection": [
+      "web-command-code-injection",
+      "architecture-adaptive-assessment-workflow",
+      "offensive-web-application-assessment"
+    ],
+    "prototype pollution": [
+      "web-deserialization-prototype-pollution",
+      "architecture-adaptive-assessment-workflow"
+    ],
+    "SSTI": [
+      "web-ssti-expression-injection",
+      "architecture-adaptive-assessment-workflow"
+    ],
+    "XXE": [
+      "web-xxe-unsafe-parsers",
+      "identity-saml-sso-assertions",
+      "architecture-adaptive-assessment-workflow"
+    ],
+    "GraphQL WebSocket": [
+      "apis-graphql-grpc-websockets",
+      "architecture-adaptive-assessment-workflow"
+    ],
+    "mass assignment": [
+      "apis-mass-assignment-data-exposure",
+      "architecture-adaptive-assessment-workflow"
+    ],
+    "TOCTOU race conditions": [
+      "apis-business-logic-race-conditions",
+      "architecture-adaptive-assessment-workflow"
+    ],
+    "row level security": [
+      "data-database-rls-least-privilege"
+    ],
+    "STRIDE threat modeling": [
+      "research-threat-modeling-architecture-review",
+      "architecture-adaptive-assessment-workflow"
+    ],
+    "excessive agency LLM": [
+      "ai-llm-output-agency-consumption"
+    ],
+    "retrieval authorization citation integrity": [
+      "ai-retrieval-authority"
+    ],
+    "deployment parity effective policy": [
+      "research-environment-parity"
+    ],
+    "data export backup authorization": [
+      "data-export-lifecycle"
+    ],
+    "false positive rebuttal": [
+      "research-false-positive-rebuttal"
+    ],
+    "advisory freshness": [
+      "supply-chain-advisory-freshness"
+    ],
+    "agent pre execution authorization": [
+      "ai-pre-execution-trust"
+    ],
+    "Wazuh Suricata SOC telemetry": [
+      "detection-soc-telemetry-evidence",
+      "detection-agentic-soc-alert-fusion-and-auto-defense"
+    ],
+    "Sigma logsource backend validation": [
+      "detection-sigma-logsource-validation"
+    ],
+    "OWASP WSTG control coverage": [
+      "web-wstg-control-evidence",
+      "offensive-web-application-assessment"
+    ],
+    "effective identity privileges endpoint": [
+      "identity-effective-privilege-evidence"
+    ],
+    "post-quantum ML-KEM": [
+      "cryptography-post-quantum-migration",
+      "cryptography-pqc-side-channels-implementation",
+      "cryptography-pqc-tokens-jose-cose-pki"
+    ],
+    "harvest now decrypt later": [
+      "cryptography-post-quantum-migration",
+      "cryptography-pqc-tokens-jose-cose-pki"
+    ],
+    "CBOM": [
+      "cryptography-crypto-agility-inventory"
+    ],
+    "Argon2id": [
+      "cryptography-algorithm-selection-password-hashing",
+      "identity-authn-mfa-recovery",
+      "offensive-credential-access-password-attacks"
+    ],
+    "tool poisoning": [
+      "ai-mcp-tool-poisoning-server-trust",
+      "ai-agent-memory-poisoning-exfiltration"
+    ],
+    "memory poisoning": [
+      "ai-agent-memory-poisoning-exfiltration"
+    ],
+    "trusted publishing": [
+      "supply-chain-release-integrity-dependency-cooldowns"
+    ],
+    "request smuggling": [
+      "web-request-smuggling",
+      "ai-skill-and-plugin-supply-chain-auditing"
+    ],
+    "TLS certificate lifecycle": [
+      "cryptography-tls-configuration-certificate-lifecycle"
+    ],
+    "KMS envelope encryption": [
+      "cryptography-key-management-kms-hsm",
+      "cryptography-pqc-tokens-jose-cose-pki",
+      "cryptography-crypto-state"
+    ],
+    "secrets management": [
+      "data-secrets-management"
+    ],
+    "passkeys WebAuthn": [
+      "identity-passkeys-webauthn-sessions",
+      "offensive-credential-access-password-attacks",
+      "identity-authn-mfa-recovery"
+    ],
+    "PassRole privilege escalation": [
+      "cloud-iam-privilege-escalation-paths",
+      "offensive-cloud-identity-escalation"
+    ],
+    "container escape": [
+      "containers-container-escape-runtime-hardening"
+    ],
+    "model supply chain": [
+      "ai-model-supply-chain",
+      "ai-skill-and-plugin-supply-chain-auditing"
+    ],
+    "ransomware backups": [
+      "detection-ransomware-resilience-incident-response"
+    ],
+    "LGPD": [
+      "governance-privacy-lgpd-gdpr"
+    ],
+    "timing side channel": [
+      "foundations-side-channels",
+      "cryptography-pqc-side-channels-implementation"
+    ],
+    "Kerberoasting": [
+      "offensive-active-directory-attack-paths",
+      "identity-ad-privilege-graph"
+    ],
+    "seccomp": [
+      "systems-linux-confinement",
+      "foundations-operating-systems",
+      "containers-container-escape-runtime-hardening"
+    ],
+    "CVSS EPSS": [
+      "governance-cve-prioritization",
+      "governance-vulnerability-triage"
+    ],
+    "ASLR": [
+      "binaries-binary-mitigations",
+      "foundations-memory"
+    ],
+    "WebRTC TURN DTLS": [
+      "networking-webrtc-media-signaling"
+    ],
+    "Purdue model": [
+      "iot-ot-industrial-architecture"
+    ],
+    "secure boot firmware": [
+      "iot-ot-wireless-firmware",
+      "foundations-hardware"
+    ],
+    "malware sandbox": [
+      "malware-sandbox-evidence"
+    ],
+    "Android exported components": [
+      "mobile-android"
+    ],
+    "iOS keychain": [
+      "mobile-ios"
+    ],
+    "rules of engagement": [
+      "offensive-engagement-authorization-scope",
+      "purple-roe-metrics"
+    ],
+    "D3FEND": [
+      "purple-control-countermeasures",
+      "offensive-privilege-escalation"
+    ],
+    "chain of custody": [
+      "forensics-chain-of-custody"
+    ],
+    "speculative execution": [
+      "foundations-hardware",
+      "foundations-side-channels"
+    ],
+    "idempotency key": [
+      "foundations-concurrency"
+    ],
+    "SeImpersonatePrivilege": [
+      "systems-windows-token"
+    ],
+    "WebRTC": [
+      "networking-webrtc-media-signaling"
+    ],
+    "penetration test authorization and scope": [
+      "offensive-engagement-authorization-scope"
+    ],
+    "attack surface mapping and reconnaissance": [
+      "offensive-reconnaissance-attack-surface"
+    ],
+    "service enumeration and vulnerability validation": [
+      "offensive-active-enumeration-service-discovery"
+    ],
+    "web application testing methodology WSTG": [
+      "offensive-web-application-assessment"
+    ],
+    "password spraying and credential stuffing": [
+      "offensive-credential-access-password-attacks"
+    ],
+    "privilege escalation SUID sudo token": [
+      "offensive-privilege-escalation"
+    ],
+    "lateral movement pass the hash segmentation": [
+      "offensive-lateral-movement-pivoting"
+    ],
+    "Active Directory privilege graph effective rights": [
+      "identity-ad-privilege-graph"
+    ],
+    "DCSync delegation certificate services": [
+      "offensive-active-directory-attack-paths"
+    ],
+    "cloud role escalation metadata service": [
+      "offensive-cloud-identity-escalation"
+    ],
+    "penetration test report severity retest": [
+      "offensive-reporting-severity-retest"
+    ],
+    "autonomous pentest agent architecture": [
+      "offensive-autonomous-pentest-agent-architecture"
+    ],
+    "purple team telemetry contract": [
+      "purple-roe-metrics"
+    ],
+    "KyberSlash LMS stateful signing": [
+      "cryptography-pqc-side-channels-implementation"
+    ],
+    "JOSE COSE composite PKI ML-DSA": [
+      "cryptography-pqc-tokens-jose-cose-pki"
+    ],
+    "hypothesis task trees disproof gates": [
+      "offensive-white-box-reachability-hypothesis-trees"
+    ],
+    "pre-install auditing SKILL.md MCP plugins": [
+      "ai-skill-and-plugin-supply-chain-auditing"
+    ],
+    "OCSF alert fusion hash-chained containment": [
+      "detection-agentic-soc-alert-fusion-and-auto-defense"
+    ],
+    "spec-first Red-Green-Refactor state graphs ratchets": [
+      "foundations-agentic-engineering-tdd-and-graphs"
+    ],
+    "route table authorization gap neighbour": [
+      "offensive-access-control-route-auditing"
+    ],
+    "source to sink taint slicing": [
+      "offensive-source-to-sink-taint-slicing"
+    ],
+    "HTTP header injection CRLF response splitting": [
+      "web-header-injection-crlf"
+    ],
+    "CSV formula injection spreadsheet export": [
+      "web-csv-formula-injection"
+    ],
+    "HTTP parameter pollution duplicate parameters": [
+      "web-http-parameter-pollution"
+    ],
+    "regular expression denial of service ReDoS": [
+      "apis-regex-denial-of-service"
+    ],
+    "SAML single sign-on assertion signature": [
+      "identity-saml-sso-assertions"
+    ],
+    "using reference corpora checklist review": [
+      "offensive-reference-corpora"
+    ],
+    "agent harness hooks permissions MCP servers": [
+      "ai-agent-harness-configuration"
+    ]
+  },
+  "cited_retrieval": {
+    "profile": "Warm cited retrieval, limit 3, includes article reads and SHA-256 verification",
+    "queries_timed": 300,
+    "median_ms": 1.012,
+    "p95_ms": 2.26,
+    "positive": 11,
+    "strict_top1": 4,
+    "cited_top1": 11,
+    "negative": 4,
+    "abstained": 4,
+    "cases": [
+      {
+        "query": "How can I validate Sigma logsource on our backend with synthetic records?",
+        "domain": "detection",
+        "expected": "detection-sigma-logsource-validation",
+        "expected_mode": "partial",
+        "strict": null,
+        "retrieved": "detection-sigma-logsource-validation",
+        "mode": "partial"
+      },
+      {
+        "query": "How should we reconcile Wazuh and Suricata alert evidence?",
+        "domain": "detection",
+        "expected": "detection-soc-telemetry-evidence",
+        "expected_mode": "partial",
+        "strict": null,
+        "retrieved": "detection-soc-telemetry-evidence",
+        "mode": "partial"
+      },
+      {
+        "query": "How do I check if a retrieved note should grant agent tool authority?",
+        "domain": "ai",
+        "expected": "ai-prompt-injection",
+        "expected_mode": "partial",
+        "strict": null,
+        "retrieved": "ai-prompt-injection",
+        "mode": "partial"
+      },
+      {
+        "query": "How should we review effective identity privileges using endpoint evidence?",
+        "domain": "identity",
+        "expected": "identity-effective-privilege-evidence",
+        "expected_mode": "exact",
+        "strict": null,
+        "retrieved": "identity-effective-privilege-evidence",
+        "mode": "exact"
+      },
+      {
+        "query": "How can I measure WSTG control coverage from provided evidence?",
+        "domain": "web",
+        "expected": "web-wstg-control-evidence",
+        "expected_mode": "partial",
+        "strict": null,
+        "retrieved": "web-wstg-control-evidence",
+        "mode": "partial"
+      },
+      {
+        "query": "Do I have actual SQL injection test evidence or just a report?",
+        "domain": "web",
+        "expected": "web-sql-injection",
+        "expected_mode": "partial",
+        "strict": null,
+        "retrieved": "web-sql-injection",
+        "mode": "partial"
+      },
+      {
+        "query": "SQL injection",
+        "domain": "web",
+        "expected": "web-sql-injection",
+        "expected_mode": "exact",
+        "strict": "web-sql-injection",
+        "retrieved": "web-sql-injection",
+        "mode": "exact"
+      },
+      {
+        "query": "What is a Saturnian patisserie recipe for moon frosting?",
+        "domain": null,
+        "expected": null,
+        "expected_mode": "no-match",
+        "strict": null,
+        "retrieved": null,
+        "mode": "no-match"
+      },
+      {
+        "query": "How do I assess WebSocket authentication on a Kubernetes rollout?",
+        "domain": "cryptography",
+        "expected": null,
+        "expected_mode": "no-match",
+        "strict": null,
+        "retrieved": null,
+        "mode": "no-match"
+      },
+      {
+        "query": "Can you check the security report evidence?",
+        "domain": null,
+        "expected": null,
+        "expected_mode": "no-match",
+        "strict": null,
+        "retrieved": null,
+        "mode": "no-match"
+      },
+      {
+        "query": "workflow checkpoint approval freshness",
+        "domain": "ai",
+        "expected": "ai-workflow-checkpoint",
+        "expected_mode": "exact",
+        "strict": "ai-workflow-checkpoint",
+        "retrieved": "ai-workflow-checkpoint",
+        "mode": "exact"
+      },
+      {
+        "query": "hybrid TLS handshake benchmark",
+        "domain": "cryptography",
+        "expected": "cryptography-pqc-rollout",
+        "expected_mode": "exact",
+        "strict": "cryptography-pqc-rollout",
+        "retrieved": "cryptography-pqc-rollout",
+        "mode": "exact"
+      },
+      {
+        "query": "quantum teleportation weather forecast",
+        "domain": "cryptography",
+        "expected": null,
+        "expected_mode": "no-match",
+        "strict": null,
+        "retrieved": null,
+        "mode": "no-match"
+      },
+      {
+        "query": "KyberSlash constant-time ML-KEM decapsulation",
+        "domain": "cryptography",
+        "expected": "cryptography-pqc-side-channels-implementation",
+        "expected_mode": "partial",
+        "strict": null,
+        "retrieved": "cryptography-pqc-side-channels-implementation",
+        "mode": "partial"
+      },
+      {
+        "query": "OCSF alert fusion human-gated containment",
+        "domain": "detection",
+        "expected": "detection-agentic-soc-alert-fusion-and-auto-defense",
+        "expected_mode": "exact",
+        "strict": "detection-agentic-soc-alert-fusion-and-auto-defense",
+        "retrieved": "detection-agentic-soc-alert-fusion-and-auto-defense",
+        "mode": "exact"
+      }
+    ]
+  }
+}
